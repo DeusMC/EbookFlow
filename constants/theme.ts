@@ -1,31 +1,74 @@
 import { Platform } from "react-native";
 
-const tintColorLight = "#007AFF";
-const tintColorDark = "#0A84FF";
+const tintColorLight = "#4A90E2";
+const tintColorDark = "#5A9AEC";
 
 export const Colors = {
   light: {
-    text: "#11181C",
+    text: "#1A1A1A",
     buttonText: "#FFFFFF",
     tabIconDefault: "#687076",
     tabIconSelected: tintColorLight,
-    link: "#007AFF",
-    backgroundRoot: "#FFFFFF", // Elevation 0
-    backgroundDefault: "#F2F2F2", // Elevation 1
-    backgroundSecondary: "#E6E6E6", // Elevation 2
-    backgroundTertiary: "#D9D9D9", // Elevation 3
+    link: "#4A90E2",
+    backgroundRoot: "#FFFFFF",
+    backgroundDefault: "#F5F5F5",
+    backgroundSecondary: "#EBEBEB",
+    backgroundTertiary: "#E0E0E0",
   },
   dark: {
-    text: "#ECEDEE",
+    text: "#E8E8E8",
     buttonText: "#FFFFFF",
     tabIconDefault: "#9BA1A6",
     tabIconSelected: tintColorDark,
-    link: "#0A84FF",
-    backgroundRoot: "#1F2123", // Elevation 0
-    backgroundDefault: "#2A2C2E", // Elevation 1
-    backgroundSecondary: "#353739", // Elevation 2
-    backgroundTertiary: "#404244", // Elevation 3
+    link: "#5A9AEC",
+    backgroundRoot: "#1A1A1A",
+    backgroundDefault: "#2A2A2A",
+    backgroundSecondary: "#353535",
+    backgroundTertiary: "#404040",
   },
+  sepia: {
+    text: "#5C4A2F",
+    buttonText: "#FFFFFF",
+    tabIconDefault: "#8A7A5F",
+    tabIconSelected: "#7A6A4F",
+    link: "#6B5B3F",
+    backgroundRoot: "#F4ECD8",
+    backgroundDefault: "#E8DCC0",
+    backgroundSecondary: "#DDD0B4",
+    backgroundTertiary: "#D2C4A8",
+  },
+};
+
+export const ReadingThemes = {
+  light: {
+    background: "#FFFFFF",
+    text: "#1A1A1A",
+    ui: "#F5F5F5",
+  },
+  sepia: {
+    background: "#F4ECD8",
+    text: "#5C4A2F",
+    ui: "#E8DCC0",
+  },
+  dark: {
+    background: "#1A1A1A",
+    text: "#E8E8E8",
+    ui: "#2A2A2A",
+  },
+};
+
+export const AccentColors = {
+  primary: "#4A90E2",
+  success: "#6FCF97",
+  warning: "#F2C94C",
+  error: "#EB5757",
+};
+
+export const HighlightColors = {
+  yellow: "rgba(255, 245, 157, 0.4)",
+  green: "rgba(165, 214, 167, 0.4)",
+  blue: "rgba(144, 202, 249, 0.4)",
+  pink: "rgba(244, 143, 177, 0.4)",
 };
 
 export const Spacing = {
@@ -56,50 +99,39 @@ export const BorderRadius = {
 export const Typography = {
   h1: {
     fontSize: 32,
-    lineHeight: 40,
     fontWeight: "700" as const,
   },
   h2: {
     fontSize: 28,
-    lineHeight: 36,
     fontWeight: "700" as const,
   },
   h3: {
     fontSize: 24,
-    lineHeight: 32,
     fontWeight: "600" as const,
   },
   h4: {
     fontSize: 20,
-    lineHeight: 28,
     fontWeight: "600" as const,
   },
   body: {
     fontSize: 16,
-    lineHeight: 24,
     fontWeight: "400" as const,
   },
   small: {
     fontSize: 14,
-    lineHeight: 20,
     fontWeight: "400" as const,
   },
   link: {
     fontSize: 16,
-    lineHeight: 24,
     fontWeight: "400" as const,
   },
 };
 
 export const Fonts = Platform.select({
   ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
     sans: "system-ui",
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
     serif: "ui-serif",
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
     rounded: "ui-rounded",
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
     mono: "ui-monospace",
   },
   default: {
@@ -116,3 +148,18 @@ export const Fonts = Platform.select({
     mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
   },
 });
+
+export const Shadows = {
+  card: {
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+    elevation: 2,
+  },
+  fab: {
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 2,
+    elevation: 3,
+  },
+};
